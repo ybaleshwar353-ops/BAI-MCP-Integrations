@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+secrets.json
+tokens.json
+mcp.json
+.mcp.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Local/private
+checkpoints/
+local/
+private/
+logs/
+*.log
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

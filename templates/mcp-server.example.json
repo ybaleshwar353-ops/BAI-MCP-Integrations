@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "example-local": {
+      "command": "node",
+      "args": ["path/to/server.js"],
+      "env": {}
+    }
+  }
+}
