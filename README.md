@@ -25,3 +25,13 @@ Alpha. Validator implemented and tested locally. Integration notes are documenta
 
 ## License
 MIT for original code. Third-party tools retain their licenses.
+
+## Related BAI repositories
+
+Part of the BAI open-source alpha ecosystem:
+
+- [BAI-AI-Video-Editing-Studio](https://github.com/ybaleshwar353-ops/BAI-AI-Video-Editing-Studio) - video editing automation scripts and MCP notes
+- [BAI-MCP-Integrations](https://github.com/ybaleshwar353-ops/BAI-MCP-Integrations) - MCP config validator and integration notes
+- [BAI-AI-Content-Automation](https://github.com/ybaleshwar353-ops/BAI-AI-Content-Automation) - agent pack, design engine and scoring
+- [BAI-Social-Media-Automation](https://github.com/ybaleshwar353-ops/BAI-Social-Media-Automation) - compliant social drafts and comment-to-DM rules
+- [BAI-FFmpeg-Tools](https://github.com/ybaleshwar353-ops/BAI-FFmpeg-Tools) - safe FFmpeg command builders
